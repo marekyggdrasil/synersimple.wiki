@@ -8,15 +8,17 @@ Depending on your operating system, there is different approach of installing no
 
 [Debian based systems](https://github.com/nodejs/node-v0.x-archive/wiki/Installing-Node.js-via-package-manager)
 
-## xclip
+## xclip, arandr
 
 Program `xclip` is required for clipboard synchronization. Without it you will not be able to copy-paste between your computers.
+
+`arandr` is required for automatic detection of screen resolution.
 
 ### Debian based systems
 
 In terminal emulator window you can install `xclip` using `apt` package manager with following command.
 
-`sudo apt-get install xclip`
+`sudo apt-get install xclip arandr`
 
 ## dependencies from npm repository
 
