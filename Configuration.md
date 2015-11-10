@@ -24,10 +24,6 @@ Or else
 
 If you still don't know which input corresponds to your keyboard and mouse, you can try different options.
 
-## check screen resolutions
-
-You need to provide screen resolutions for server computer, as well as for side screen computers.
-
 ## define xinput device for your mouse
 
 To list available xinput devices use
@@ -48,7 +44,7 @@ On each computer replace root hostname by its own hostname, so that each side sc
 
 ## example *conf.json* file.
 
-Following configuration file represents case of three computers, a desktop that controls two laptops as side screens, machine names as *laptop1* is placed on left side and *laptop2* is placed on right side of desktop screen. Both laptops have resolution of screen 1024x768 while desktop screen is 1280x800.
+Following configuration file represents case of three computers, a desktop that controls two laptops as side screens, machine names as *laptop1* is placed on left side and *laptop2* is placed on right side of desktop screen.
 
 Keyboard input device is `/dev/input/event3` and mouse is `/dev/input/event7`, xinput id for mouse is 9. Desktop local network IP address is 192.168.2.52 and listening port that has been chosen is 3000.
 
@@ -60,21 +56,15 @@ Keyboard input device is `/dev/input/event3` and mouse is `/dev/input/event7`, x
 	"mouse" : "event7",
 	"keyboard" : "event3",
 	"xinput" : 9,
-	"resx" : 1280,
-	"resy" : 800,
 	"network" :
 		{
 			"left" :
 				{
-					"hostname" : "laptop1",
-					"resx" : 1024,
-					"resy" : 768
+					"hostname" : "laptop1"
 				},
 			"right" :
 				{
-					"hostname" : "laptop2",
-					"resx" : 1024,
-					"resy" : 768
+					"hostname" : "laptop2"
 				}
 		}
 }
