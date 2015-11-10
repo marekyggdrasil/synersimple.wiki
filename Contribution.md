@@ -6,10 +6,6 @@ If you would like to contribute to `synersimple` project, here are list if thing
 
 This will allow to use `synersimple` anywhere without worrying if someone will sniff out content of clipboard or password we are typing.
 
-* auto-detect screen resolution for simpler configuration
-
-Screen resolution on Y axis is not really needed, X axis is required to know if control should be switched to another computer. If the length of the screen could be automatically detected, one line of configuration could be saved making the project easier to setup.
-
 * make it possible to use all keyboard keys
 
 This requires contributing to [RobotJS](https://github.com/octalmage/robotjs) library. New keys are being added continuously through development process, it takes time as they are being tested cross platform before merge.
